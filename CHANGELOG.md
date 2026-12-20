@@ -5,6 +5,17 @@
 
 * add .env file creation from template in entrypoint scripts ([e0a9116](https://github.com/bauer-group/DEMO-PHP-Dockerized/commit/e0a9116dca818a1043511f7499f795f5a6b7ba95))
 
+## [0.4.11](https://github.com/bauer-group/DEMO-PHP-Symfony/compare/v0.4.10...v0.4.11) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump the symfony group across 1 directory with 4 updates ([#47](https://github.com/bauer-group/DEMO-PHP-Symfony/issues/47)) ([54f3dfa](https://github.com/bauer-group/DEMO-PHP-Symfony/commit/54f3dfafae31a0e656fc66fd611ddedc8bc67630))
+
+### 🔧 Maintenance
+
+* **deps-dev:** bump the dev-dependencies group across 1 directory with 3 updates ([#49](https://github.com/bauer-group/DEMO-PHP-Symfony/issues/49)) ([753ccb8](https://github.com/bauer-group/DEMO-PHP-Symfony/commit/753ccb8582ef193de7cde4bea65d5446cfcd493b))
+* update Dockerfile version to 0.4.10 ([6a90bd2](https://github.com/bauer-group/DEMO-PHP-Symfony/commit/6a90bd292b7a6566f511084168e56715e40dff15))
+
 ## [0.4.10](https://github.com/bauer-group/DEMO-PHP-Symfony/compare/v0.4.9...v0.4.10) (2026-12-13)
 
 ### 🐛 Bug Fixes
