@@ -5,6 +5,16 @@
 
 * add .env file creation from template in entrypoint scripts ([e0a9116](https://github.com/bauer-group/DEMO-PHP-Dockerized/commit/e0a9116dca818a1043511f7499f795f5a6b7ba95))
 
+## [0.4.12](https://github.com/bauer-group/DEMO-PHP-Symfony/compare/v0.4.11...v0.4.12) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump the twig group in /app with 2 updates ([#50](https://github.com/bauer-group/DEMO-PHP-Symfony/issues/50)) ([a4c2638](https://github.com/bauer-group/DEMO-PHP-Symfony/commit/a4c2638ff660a42fd28bab29cb6588eceda3e17b))
+
+### 🔧 Maintenance
+
+* update Dockerfile version to 0.4.11 ([757a60a](https://github.com/bauer-group/DEMO-PHP-Symfony/commit/757a60a15ff5f3e0c9365c34cb75a5fafefce2f2))
+
 ## [0.4.11](https://github.com/bauer-group/DEMO-PHP-Symfony/compare/v0.4.10...v0.4.11) (2026-12-20)
 
 ### 🐛 Bug Fixes
